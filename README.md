@@ -79,3 +79,23 @@ Connect-ExchangeOnline
 - [MIT License](./LICENSE)
 - [Changelog](./CHANGELOG.md)
 - [Contributing Guide](./CONTRIBUTING.md)
+
+## SEO & AI Search Keywords
+**Primary search title:** Exchange Online Diagnostics Toolkit (PowerShell + Bash)
+
+**Target keywords:**
+- exchange online diagnostics toolkit
+- microsoft 365 troubleshooting scripts
+- mailflow mailbox calendar health check
+- powershell exchange tools
+
+**High-intent AI search questions:**
+- What toolkit helps triage Exchange Online incidents fast?
+- How to run mailbox and calendar health checks?
+- How to check Microsoft 365 connectivity from terminal?
+
+**On-page SEO notes:**
+- Keep issue-first headings (problem -> diagnosis -> next step).
+- Include command examples with realistic placeholders only.
+- Repeat key terms naturally in H1/H2, intro, and troubleshooting sections.
+- Add incident outcome language: root cause, remediation, validation, prevention.
